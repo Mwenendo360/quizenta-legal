@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Account &amp; Data — Quizenta</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.7;
+      padding: 0 16px 64px;
+    }
+    header {
+      background: #0f172a;
+      color: #f1f5f9;
+      padding: 24px 16px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    header .brand { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #ef4444; font-weight: 700; margin-bottom: 6px; }
+    header h1 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+    header .meta { font-size: 13px; color: #94a3b8; }
+    .container { max-width: 680px; margin: 0 auto; }
+    h2 { font-size: 18px; font-weight: 700; color: #0f172a; margin: 36px 0 12px; border-left: 4px solid #ef4444; padding-left: 12px; }
+    p { margin-bottom: 14px; font-size: 15px; color: #334155; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0 20px; font-size: 14px; }
+    th { background: #f1f5f9; color: #0f172a; font-weight: 600; text-align: left; padding: 10px 14px; border: 1px solid #e2e8f0; }
+    td { padding: 10px 14px; border: 1px solid #e2e8f0; color: #334155; vertical-align: top; }
+    .cta-card {
+      background: #fff1f2;
+      border: 1.5px solid #fecaca;
+      border-radius: 14px;
+      padding: 28px 28px 24px;
+      margin: 28px 0;
+      text-align: center;
+    }
+    .cta-card .icon { font-size: 40px; margin-bottom: 12px; }
+    .cta-card h3 { font-size: 18px; font-weight: 700; color: #0f172a; margin-bottom: 8px; }
+    .cta-card p { font-size: 14px; color: #64748b; margin-bottom: 20px; }
+    .btn {
+      display: inline-block;
+      background: #ef4444;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 13px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: background 0.15s;
+    }
+    .btn:hover { background: #dc2626; }
+    .info-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 10px;
+      padding: 16px 20px;
+      font-size: 14px;
+      color: #166534;
+      margin: 20px 0;
+    }
+    .warning-box {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-radius: 10px;
+      padding: 16px 20px;
+      font-size: 14px;
+      color: #9a3412;
+      margin: 20px 0;
+    }
+    nav { text-align: center; margin-bottom: 32px; }
+    nav a { color: #7c3aed; text-decoration: none; font-size: 14px; margin: 0 12px; }
+    nav a:hover { text-decoration: underline; }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #e2e8f0; font-size: 12px; color: #94a3b8; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Quizenta</div>
+    <h1>Delete Account &amp; Data</h1>
+    <div class="meta">Submit a request to permanently delete your Quizenta account and all associated data</div>
+  </header>
+
+  <div class="container">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-service.html">Terms of Service</a>
+    </nav>
+
+    <p>You have the right to request the deletion of your Quizenta account and all personal data we hold about you. This page explains what data will be deleted, what may be retained, and how to submit your request.</p>
+
+    <div class="cta-card">
+      <div class="icon">🗑️</div>
+      <h3>Request Account Deletion</h3>
+      <p>Send an email from the address associated with your Quizenta account. We will process your request within 30 days.</p>
+      <a class="btn" href="mailto:mwenendoafrica@gmail.com?subject=Account%20Deletion%20Request&body=Hello%2C%0A%0AI%20would%20like%20to%20request%20the%20permanent%20deletion%20of%20my%20Quizenta%20account%20and%20all%20associated%20data.%0A%0ARegistered%20email%3A%20%5Byour%20email%20here%5D%0A%0AThank%20you.">
+        Email Deletion Request
+      </a>
+    </div>
+
+    <div class="info-box">
+      ✅ <strong>What to include in your email:</strong> Your registered email address and a brief statement requesting account deletion. We will verify your identity before processing the request.
+    </div>
+
+    <h2>What Gets Deleted</h2>
+    <p>Upon a verified deletion request, we will permanently remove the following data within 30 days:</p>
+    <table>
+      <tr><th>Data</th><th>Deletion Timeline</th></tr>
+      <tr><td>Firebase Authentication account (email, display name, login history)</td><td>Within 30 days</td></tr>
+      <tr><td>Quiz scores and completion history</td><td>Within 30 days</td></tr>
+      <tr><td>In-app wallet balance and transaction records</td><td>Within 30 days</td></tr>
+      <tr><td>Category preferences and progress data</td><td>Within 30 days</td></tr>
+      <tr><td>Any profile information you have provided</td><td>Within 30 days</td></tr>
+    </table>
+
+    <h2>What May Be Retained</h2>
+    <p>Certain data may be retained after your account is deleted where required by law or for legitimate business purposes:</p>
+    <table>
+      <tr><th>Data</th><th>Reason for Retention</th><th>Retention Period</th></tr>
+      <tr><td>Payment transaction records (M-Pesa codes, amounts)</td><td>Financial and tax compliance</td><td>7 years (as required by Kenyan law)</td></tr>
+      <tr><td>Anonymised, aggregated usage statistics</td><td>Product improvement (no personal identifiers)</td><td>Indefinitely</td></tr>
+      <tr><td>Records of abuse or policy violations</td><td>Safety and fraud prevention</td><td>Up to 3 years</td></tr>
+    </table>
+
+    <div class="warning-box">
+      ⚠️ <strong>Please note:</strong> Account deletion is permanent and irreversible. Any remaining wallet balance will be forfeited and cannot be refunded. Quiz progress and scores cannot be recovered after deletion.
+    </div>
+
+    <h2>Processing Time</h2>
+    <p>We aim to acknowledge your request within 3 business days and complete the deletion within 30 days. If we need to verify your identity or clarify your request, we will contact you at the email address you used to submit the request.</p>
+
+    <h2>Alternative: Delete the App</h2>
+    <p>If you simply want to stop using Quizenta without deleting your account, you can uninstall the app from your device. Any data stored locally on your device (quiz progress cached offline) will be removed when you uninstall. Your account and server-side data will remain until you submit a formal deletion request.</p>
+
+    <h2>Contact Us</h2>
+    <p>If you have questions about the deletion process or your data rights, please contact us at:</p>
+    <p style="margin-top:4px;"><a href="mailto:mwenendoafrica@gmail.com" style="color:#7c3aed;font-weight:600;">mwenendoafrica@gmail.com</a></p>
+
+    <footer>© 2026 Quizenta · Your data rights matter to us.</footer>
+  </div>
+</body>
+</html>
